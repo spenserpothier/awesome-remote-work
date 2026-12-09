@@ -36,6 +36,8 @@ Various books about working remotely. Includes personal stories along with how-t
 
 Tools to make working remotely easier.
 
+- [Device Tool Shed Webcam Test](https://devicetoolshed.com/webcam-test/) - Check a camera preview in the browser before joining a call.
+
 ## Contribute
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.
